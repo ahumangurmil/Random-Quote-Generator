@@ -1,0 +1,29 @@
+.footer {
+  width: 100%;
+  padding: 1.5rem 2rem;
+  background-color: #fff;
+  border-top: 1px solid #e0e0e0;
+  box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  /* REMOVE these lines: */
+  /* position: absolute; */
+  /* bottom: 0; */
+}
+
+.footer-content {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.social-links a {
+  color: #4a90e2;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #357ABD;
+  text-decoration: underline;
+}
